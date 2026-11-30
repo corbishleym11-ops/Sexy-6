@@ -1,7 +1,7 @@
 {
   "league": "Sexy 6",
   "season": 2026,
-  "updatedAt": 1795451773832,
+  "updatedAt": 1796071347499,
   "slates": {
     "0": [
       {
@@ -1184,6 +1184,86 @@
         "detail": "11/28 - 4:15 PM EST",
         "date": "2026-11-28T21:15Z"
       }
+    ],
+    "14": [
+      {
+        "id": "401869533",
+        "away": "Texas Tech",
+        "home": "Utah",
+        "awayName": "Texas Tech",
+        "homeName": "Utah",
+        "awayAbbr": "TTU",
+        "homeAbbr": "UTAH",
+        "favSide": "home",
+        "spread": 2.5,
+        "totalLine": 61.5,
+        "detail": "12/4 - 8:00 PM EST · Big 12 Championship"
+      },
+      {
+        "id": "401858318",
+        "away": "Wake Forest",
+        "home": "Miami",
+        "awayName": "Wake Forest",
+        "homeName": "Miami",
+        "awayAbbr": "WAKE",
+        "homeAbbr": "MIA",
+        "favSide": "home",
+        "spread": 3.5,
+        "totalLine": 58.5,
+        "detail": "12/5 - 12:00 PM EST · ACC Championship"
+      },
+      {
+        "id": "401869545",
+        "away": "Texas",
+        "home": "Georgia",
+        "awayName": "Texas",
+        "homeName": "Georgia",
+        "awayAbbr": "TEX",
+        "homeAbbr": "UGA",
+        "favSide": "home",
+        "spread": 9.5,
+        "totalLine": 44.5,
+        "detail": "12/5 - 4:00 PM EST · SEC Championship"
+      },
+      {
+        "id": "401869534",
+        "away": "Indiana",
+        "home": "UCLA",
+        "awayName": "Indiana",
+        "homeName": "UCLA",
+        "awayAbbr": "IU",
+        "homeAbbr": "UCLA",
+        "favSide": "away",
+        "spread": 14,
+        "totalLine": 38.5,
+        "detail": "12/5 - 8:00 PM EST · Big Ten Championship"
+      },
+      {
+        "id": "401869532",
+        "away": "North Texas",
+        "home": "UTSA",
+        "awayName": "North Texas",
+        "homeName": "UTSA",
+        "awayAbbr": "UNT",
+        "homeAbbr": "UTSA",
+        "favSide": "home",
+        "spread": 7.5,
+        "totalLine": 54.5,
+        "detail": "12/5 - 8:00 PM EST · American Championship"
+      },
+      {
+        "id": "401869542",
+        "away": "San Diego State",
+        "home": "Boise State",
+        "awayName": "San Diego State",
+        "homeName": "Boise State",
+        "awayAbbr": "SDSU",
+        "homeAbbr": "BOIS",
+        "favSide": "home",
+        "spread": 16.5,
+        "totalLine": 57.5,
+        "detail": "12/4 - 8:00 PM EST · Pac-12 Championship"
+      }
     ]
   },
   "picks": {
@@ -1445,6 +1525,26 @@
         "dog": "401858531",
         "over": "401858528",
         "under": "401856866"
+      }
+    },
+    "13": {
+      "Matt": {
+        "fav": "401858543",
+        "dog": "401858541",
+        "over": "401858541",
+        "under": "401858540"
+      },
+      "Shaq": {
+        "dog": "401856761",
+        "fav": "401858540",
+        "under": "401856763",
+        "over": "401858543"
+      },
+      "Adam": {
+        "under": "401858536",
+        "over": "401856761",
+        "dog": "401858543",
+        "fav": "401856763"
       }
     }
   },
@@ -1760,6 +1860,32 @@
         "team": "Arkansas",
         "opp": "Texas"
       }
+    },
+    "13": {
+      "Adam": {
+        "gameId": "401856756",
+        "side": "home",
+        "spread": 11.5,
+        "label": "Texas A&M +11.5",
+        "team": "Texas A&M",
+        "opp": "Texas"
+      },
+      "Shaq": {
+        "gameId": "401862842",
+        "side": "home",
+        "spread": 16.5,
+        "label": "Charlotte +16.5",
+        "team": "Charlotte",
+        "opp": "Navy"
+      },
+      "Matt": {
+        "gameId": "401862838",
+        "side": "away",
+        "spread": 19.5,
+        "label": "Temple +19.5",
+        "team": "Temple",
+        "opp": "Memphis"
+      }
     }
   },
   "wt": {
@@ -1768,97 +1894,97 @@
         "team": "Texas",
         "total": 9.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "10-2"
       },
       {
         "team": "Georgia",
         "total": 9.5,
         "est": false,
-        "rec": "10-1"
+        "rec": "11-1"
       },
       {
         "team": "Alabama",
         "total": 8.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "9-3"
       },
       {
         "team": "LSU",
         "total": 8.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "7-5"
       },
       {
         "team": "Texas A&M",
         "total": 8.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "Oklahoma",
         "total": 7.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Ole Miss",
         "total": 7.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Tennessee",
         "total": 7.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "10-2"
       },
       {
         "team": "Florida",
         "total": 7.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Missouri",
         "total": 6.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "7-5"
       },
       {
         "team": "Auburn",
         "total": 6.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "South Carolina",
         "total": 6.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "Vanderbilt",
         "total": 5.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "Arkansas",
         "total": 4.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "Mississippi State",
         "total": 4.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "Kentucky",
         "total": 4.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       }
     ],
     "Big Ten": [
@@ -1866,109 +1992,109 @@
         "team": "Oregon",
         "total": 10.5,
         "est": false,
-        "rec": "8-3"
+        "rec": "8-4"
       },
       {
         "team": "Indiana",
         "total": 10.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "10-2"
       },
       {
         "team": "Penn State",
         "total": 9.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "7-5"
       },
       {
         "team": "Ohio State",
         "total": 9.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Michigan",
         "total": 8.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "USC",
         "total": 8.5,
         "est": false,
-        "rec": "8-3"
+        "rec": "9-3"
       },
       {
         "team": "Illinois",
         "total": 7.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "Washington",
         "total": 7.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Iowa",
         "total": 7.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "10-2"
       },
       {
         "team": "Wisconsin",
         "total": 6.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Nebraska",
         "total": 6.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "7-5"
       },
       {
         "team": "Minnesota",
         "total": 6.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "UCLA",
         "total": 5.5,
         "est": false,
-        "rec": "10-1"
+        "rec": "10-2"
       },
       {
         "team": "Northwestern",
         "total": 5.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "7-5"
       },
       {
         "team": "Maryland",
         "total": 4.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "Rutgers",
         "total": 4.5,
         "est": false,
-        "rec": "3-8"
+        "rec": "3-9"
       },
       {
         "team": "Michigan State",
         "total": 3.5,
         "est": false,
-        "rec": "3-8"
+        "rec": "4-8"
       },
       {
         "team": "Purdue",
         "total": 3.5,
         "est": false,
-        "rec": "3-8"
+        "rec": "3-9"
       }
     ],
     "Big 12": [
@@ -1976,97 +2102,97 @@
         "team": "Texas Tech",
         "total": 11.5,
         "est": false,
-        "rec": "10-1"
+        "rec": "11-1"
       },
       {
         "team": "Utah",
         "total": 8.5,
         "est": false,
-        "rec": "11-0"
+        "rec": "12-0"
       },
       {
         "team": "BYU",
         "total": 8.5,
         "est": false,
-        "rec": "9-2"
+        "rec": "10-2"
       },
       {
         "team": "Houston",
         "total": 7.5,
         "est": false,
-        "rec": "8-3"
+        "rec": "9-3"
       },
       {
         "team": "Arizona",
         "total": 7.5,
         "est": false,
-        "rec": "8-3"
+        "rec": "9-3"
       },
       {
         "team": "Kansas State",
         "total": 7.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "Baylor",
         "total": 6.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "TCU",
         "total": 6.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "Arizona State",
         "total": 6.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "Oklahoma State",
         "total": 5.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Cincinnati",
         "total": 5.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "UCF",
         "total": 5.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "Kansas",
         "total": 5.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "4-8"
       },
       {
         "team": "West Virginia",
         "total": 5.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "Iowa State",
         "total": 4.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "6-6"
       },
       {
         "team": "Colorado",
         "total": 4.5,
         "est": false,
-        "rec": "4-7"
+        "rec": "5-7"
       }
     ],
     "ACC": [
@@ -2074,103 +2200,103 @@
         "team": "Miami",
         "total": 10.5,
         "est": false,
-        "rec": "10-1"
+        "rec": "11-1"
       },
       {
         "team": "SMU",
         "total": 8.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "7-5"
       },
       {
         "team": "Clemson",
         "total": 7.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "8-4"
       },
       {
         "team": "Louisville",
         "total": 7.5,
         "est": false,
-        "rec": "8-3"
+        "rec": "8-4"
       },
       {
         "team": "Pittsburgh",
         "total": 7.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "Virginia",
         "total": 7.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "7-5"
       },
       {
         "team": "Virginia Tech",
         "total": 7.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "6-6"
       },
       {
         "team": "NC State",
         "total": 7.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "Georgia Tech",
         "total": 6.5,
         "est": false,
-        "rec": "3-8"
+        "rec": "3-9"
       },
       {
         "team": "Florida State",
         "total": 6.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "California",
         "total": 6.5,
         "est": false,
-        "rec": "3-8"
+        "rec": "4-8"
       },
       {
         "team": "Wake Forest",
         "total": 5.5,
         "est": false,
-        "rec": "10-1"
+        "rec": "11-1"
       },
       {
         "team": "Duke",
         "total": 5.5,
         "est": false,
-        "rec": "7-4"
+        "rec": "7-5"
       },
       {
         "team": "North Carolina",
         "total": 4.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "6-6"
       },
       {
         "team": "Syracuse",
         "total": 4.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       },
       {
         "team": "Stanford",
         "total": 3.5,
         "est": false,
-        "rec": "6-5"
+        "rec": "7-5"
       },
       {
         "team": "Boston College",
         "total": 3.5,
         "est": false,
-        "rec": "5-6"
+        "rec": "5-7"
       }
     ]
   },
@@ -2232,7 +2358,8 @@
   },
   "locks": {
     "0": true,
-    "12": true
+    "12": true,
+    "13": true
   },
   "scores": {
     "401856634": {
@@ -2931,6 +3058,76 @@
     "401856755": {
       "a": 3,
       "h": 45,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856756": {
+      "a": 16,
+      "h": 6,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856757": {
+      "a": 30,
+      "h": 23,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856758": {
+      "a": 25,
+      "h": 10,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856759": {
+      "a": 26,
+      "h": 10,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856760": {
+      "a": 0,
+      "h": 63,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856761": {
+      "a": 21,
+      "h": 24,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856762": {
+      "a": 17,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856763": {
+      "a": 34,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856764": {
+      "a": 17,
+      "h": 21,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856765": {
+      "a": 26,
+      "h": 12,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -3673,6 +3870,62 @@
     "401856872": {
       "a": 38,
       "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856873": {
+      "a": 21,
+      "h": 42,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856874": {
+      "a": 27,
+      "h": 30,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856875": {
+      "a": 28,
+      "h": 47,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856876": {
+      "a": 10,
+      "h": 42,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856877": {
+      "a": 47,
+      "h": 49,
+      "done": true,
+      "detail": "Final/2OT",
+      "state": "post"
+    },
+    "401856878": {
+      "a": 20,
+      "h": 38,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856879": {
+      "a": 27,
+      "h": 48,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401856880": {
+      "a": 28,
+      "h": 52,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -4482,6 +4735,55 @@
       "detail": "Final",
       "state": "post"
     },
+    "401858311": {
+      "a": 11,
+      "h": 45,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858312": {
+      "a": 7,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858313": {
+      "a": 6,
+      "h": 35,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858314": {
+      "a": 52,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858315": {
+      "a": 17,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858316": {
+      "a": 34,
+      "h": 35,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858317": {
+      "a": 37,
+      "h": 13,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401858422": {
       "a": 7,
       "h": 59,
@@ -5280,6 +5582,69 @@
       "detail": "Final/OT",
       "state": "post"
     },
+    "401858536": {
+      "a": 7,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858537": {
+      "a": 17,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858538": {
+      "a": 14,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858539": {
+      "a": 27,
+      "h": 26,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858540": {
+      "a": 0,
+      "h": 45,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858541": {
+      "a": 33,
+      "h": 27,
+      "done": true,
+      "detail": "Final/2OT",
+      "state": "post"
+    },
+    "401858542": {
+      "a": 25,
+      "h": 21,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858543": {
+      "a": 45,
+      "h": 10,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401858544": {
+      "a": 5,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401859184": {
       "a": 0,
       "h": 52,
@@ -5630,6 +5995,34 @@
       "detail": "Final",
       "state": "post"
     },
+    "401860926": {
+      "a": 49,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401860927": {
+      "a": 38,
+      "h": 10,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401860928": {
+      "a": 31,
+      "h": 37,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401860929": {
+      "a": 14,
+      "h": 20,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401861962": {
       "a": 7,
       "h": 56,
@@ -5675,6 +6068,13 @@
     "401861968": {
       "a": 21,
       "h": 29,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401861969": {
+      "a": 17,
+      "h": 10,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -6246,6 +6646,55 @@
       "detail": "Final",
       "state": "post"
     },
+    "401862837": {
+      "a": 42,
+      "h": 16,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862838": {
+      "a": 35,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862839": {
+      "a": 24,
+      "h": 34,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862840": {
+      "a": 22,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862841": {
+      "a": 35,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862842": {
+      "a": 28,
+      "h": 26,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401862843": {
+      "a": 8,
+      "h": 23,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401864424": {
       "a": 7,
       "h": 42,
@@ -6627,6 +7076,41 @@
     "401864545": {
       "a": 3,
       "h": 52,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401864546": {
+      "a": 19,
+      "h": 42,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401864547": {
+      "a": 13,
+      "h": 16,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401864548": {
+      "a": 14,
+      "h": 34,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401864549": {
+      "a": 38,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401864550": {
+      "a": 24,
+      "h": 31,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -7135,6 +7619,48 @@
       "detail": "Final",
       "state": "post"
     },
+    "401866470": {
+      "a": 12,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401866471": {
+      "a": 28,
+      "h": 24,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401866472": {
+      "a": 17,
+      "h": 9,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401866473": {
+      "a": 34,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401866474": {
+      "a": 17,
+      "h": 10,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401866475": {
+      "a": 16,
+      "h": 13,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401866476": {
       "a": 28,
       "h": 27,
@@ -7352,6 +7878,13 @@
       "detail": "Final/OT",
       "state": "post"
     },
+    "401869930": {
+      "a": 13,
+      "h": 20,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401869931": {
       "a": 14,
       "h": 17,
@@ -7408,6 +7941,13 @@
       "detail": "Final",
       "state": "post"
     },
+    "401869939": {
+      "a": 7,
+      "h": 21,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401869940": {
       "a": 14,
       "h": 22,
@@ -7457,6 +7997,13 @@
       "detail": "Final",
       "state": "post"
     },
+    "401869947": {
+      "a": 10,
+      "h": 66,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401869948": {
       "a": 27,
       "h": 31,
@@ -7499,6 +8046,13 @@
       "detail": "Final",
       "state": "post"
     },
+    "401869954": {
+      "a": 3,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401869955": {
       "a": 31,
       "h": 17,
@@ -7523,6 +8077,13 @@
     "401869958": {
       "a": 27,
       "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869959": {
+      "a": 40,
+      "h": 38,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -7660,6 +8221,13 @@
       "detail": "Final/OT",
       "state": "post"
     },
+    "401870804": {
+      "a": 35,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401871045": {
       "a": 26,
       "h": 28,
@@ -7779,6 +8347,20 @@
       "detail": "Final",
       "state": "post"
     },
+    "401871062": {
+      "a": 28,
+      "h": 14,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401871063": {
+      "a": 52,
+      "h": 29,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401871066": {
       "a": 3,
       "h": 22,
@@ -7891,6 +8473,20 @@
       "detail": "Final",
       "state": "post"
     },
+    "401871082": {
+      "a": 16,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401871083": {
+      "a": 35,
+      "h": 49,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
     "401871089": {
       "a": 35,
       "h": 52,
@@ -7978,6 +8574,20 @@
     "401871101": {
       "a": 40,
       "h": 35,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401871102": {
+      "a": 27,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401871103": {
+      "a": 27,
+      "h": 10,
       "done": true,
       "detail": "Final",
       "state": "post"
@@ -11210,6 +11820,16 @@
       "awayAbbr": "UVA",
       "homeAbbr": "VT",
       "week": 13
+    },
+    "401858318": {
+      "spread": 3.5,
+      "favAbbr": "MIA",
+      "favSide": "home",
+      "away": "Wake Forest",
+      "home": "Miami",
+      "awayAbbr": "WAKE",
+      "homeAbbr": "MIA",
+      "week": 14
     },
     "401858422": {
       "spread": 42.5,
@@ -15186,6 +15806,86 @@
       "homeAbbr": "UL",
       "week": 1
     },
+    "401869532": {
+      "spread": 7.5,
+      "favAbbr": "UTSA",
+      "favSide": "home",
+      "away": "North Texas",
+      "home": "UTSA",
+      "awayAbbr": "UNT",
+      "homeAbbr": "UTSA",
+      "week": 14
+    },
+    "401869533": {
+      "spread": 2.5,
+      "favAbbr": "UTAH",
+      "favSide": "home",
+      "away": "Texas Tech",
+      "home": "Utah",
+      "awayAbbr": "TTU",
+      "homeAbbr": "UTAH",
+      "week": 14
+    },
+    "401869534": {
+      "spread": 14,
+      "favAbbr": "IU",
+      "favSide": "away",
+      "away": "Indiana",
+      "home": "UCLA",
+      "awayAbbr": "IU",
+      "homeAbbr": "UCLA",
+      "week": 14
+    },
+    "401869535": {
+      "spread": 13.5,
+      "favAbbr": "LIB",
+      "favSide": "home",
+      "away": "Jacksonville State",
+      "home": "Liberty",
+      "awayAbbr": "JXST",
+      "homeAbbr": "LIB",
+      "week": 14
+    },
+    "401869536": {
+      "spread": 7.5,
+      "favAbbr": "TOL",
+      "favSide": "away",
+      "away": "Toledo",
+      "home": "Buffalo",
+      "awayAbbr": "TOL",
+      "homeAbbr": "BUFF",
+      "week": 14
+    },
+    "401869542": {
+      "spread": 16.5,
+      "favAbbr": "BOIS",
+      "favSide": "home",
+      "away": "San Diego State",
+      "home": "Boise State",
+      "awayAbbr": "SDSU",
+      "homeAbbr": "BOIS",
+      "week": 14
+    },
+    "401869545": {
+      "spread": 9.5,
+      "favAbbr": "UGA",
+      "favSide": "home",
+      "away": "Texas",
+      "home": "Georgia",
+      "awayAbbr": "TEX",
+      "homeAbbr": "UGA",
+      "week": 14
+    },
+    "401869546": {
+      "spread": 3,
+      "favAbbr": "GASO",
+      "favSide": "home",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
+      "awayAbbr": "LT",
+      "homeAbbr": "GASO",
+      "week": 14
+    },
     "401869842": {
       "spread": 1.5,
       "favAbbr": "LT",
@@ -16025,6 +16725,190 @@
       "awayAbbr": "USM",
       "homeAbbr": "ODU",
       "week": 13
+    },
+    "401874049": {
+      "spread": 7,
+      "favAbbr": "UNM",
+      "favSide": "home",
+      "away": "North Dakota State",
+      "home": "New Mexico",
+      "awayAbbr": "NDSU",
+      "homeAbbr": "UNM",
+      "week": 14
     }
+  },
+  "pools": {
+    "14": [
+      {
+        "id": "401869535",
+        "date": "2026-12-04T23:00Z",
+        "away": "Jacksonville State",
+        "home": "Liberty",
+        "awayName": "Jacksonville State",
+        "homeName": "Liberty",
+        "awayAbbr": "JXST",
+        "homeAbbr": "LIB",
+        "favSide": "home",
+        "favAbbr": "LIB",
+        "spread": 13.5,
+        "totalLine": 51.5,
+        "detail": "12/4 - 6:00 PM EST · Conference USA Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869546",
+        "date": "2026-12-05T00:00Z",
+        "away": "Louisiana Tech",
+        "home": "Georgia Southern",
+        "awayName": "Louisiana Tech",
+        "homeName": "Georgia Southern",
+        "awayAbbr": "LT",
+        "homeAbbr": "GASO",
+        "favSide": "home",
+        "favAbbr": "GASO",
+        "spread": 3,
+        "totalLine": 52.5,
+        "detail": "12/4 - 7:00 PM EST · Sun Belt Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869533",
+        "date": "2026-12-05T01:00Z",
+        "away": "Texas Tech",
+        "home": "Utah",
+        "awayName": "Texas Tech",
+        "homeName": "Utah",
+        "awayAbbr": "TTU",
+        "homeAbbr": "UTAH",
+        "favSide": "home",
+        "favAbbr": "UTAH",
+        "spread": 2.5,
+        "totalLine": 61.5,
+        "detail": "12/4 - 8:00 PM EST · Big 12 Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869542",
+        "date": "2026-12-05T01:00Z",
+        "away": "San Diego State",
+        "home": "Boise State",
+        "awayName": "San Diego State",
+        "homeName": "Boise State",
+        "awayAbbr": "SDSU",
+        "homeAbbr": "BOIS",
+        "favSide": "home",
+        "favAbbr": "BOIS",
+        "spread": 16.5,
+        "totalLine": 57.5,
+        "detail": "12/4 - 8:00 PM EST · Pac-12 Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401874049",
+        "date": "2026-12-05T02:00Z",
+        "away": "North Dakota State",
+        "home": "New Mexico",
+        "awayName": "North Dakota State",
+        "homeName": "New Mexico",
+        "awayAbbr": "NDSU",
+        "homeAbbr": "UNM",
+        "favSide": "home",
+        "favAbbr": "UNM",
+        "spread": 7,
+        "totalLine": 40.5,
+        "detail": "12/4 - 9:00 PM EST · Mountain West Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401858318",
+        "date": "2026-12-05T17:00Z",
+        "away": "Wake Forest",
+        "home": "Miami",
+        "awayName": "Wake Forest",
+        "homeName": "Miami",
+        "awayAbbr": "WAKE",
+        "homeAbbr": "MIA",
+        "favSide": "home",
+        "favAbbr": "MIA",
+        "spread": 3.5,
+        "totalLine": 58.5,
+        "detail": "12/5 - 12:00 PM EST · ACC Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869536",
+        "date": "2026-12-05T17:00Z",
+        "away": "Toledo",
+        "home": "Buffalo",
+        "awayName": "Toledo",
+        "homeName": "Buffalo",
+        "awayAbbr": "TOL",
+        "homeAbbr": "BUFF",
+        "favSide": "away",
+        "favAbbr": "TOL",
+        "spread": 7.5,
+        "totalLine": 49.5,
+        "detail": "12/5 - 12:00 PM EST · MAC Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869545",
+        "date": "2026-12-05T21:00Z",
+        "away": "Texas",
+        "home": "Georgia",
+        "awayName": "Texas",
+        "homeName": "Georgia",
+        "awayAbbr": "TEX",
+        "homeAbbr": "UGA",
+        "favSide": "home",
+        "favAbbr": "UGA",
+        "spread": 9.5,
+        "totalLine": 44.5,
+        "detail": "12/5 - 4:00 PM EST · SEC Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869534",
+        "date": "2026-12-06T01:00Z",
+        "away": "Indiana",
+        "home": "UCLA",
+        "awayName": "Indiana",
+        "homeName": "UCLA",
+        "awayAbbr": "IU",
+        "homeAbbr": "UCLA",
+        "favSide": "away",
+        "favAbbr": "IU",
+        "spread": 14,
+        "totalLine": 38.5,
+        "detail": "12/5 - 8:00 PM EST · Big Ten Championship",
+        "state": "pre",
+        "completed": false
+      },
+      {
+        "id": "401869532",
+        "date": "2026-12-06T01:00Z",
+        "away": "North Texas",
+        "home": "UTSA",
+        "awayName": "North Texas",
+        "homeName": "UTSA",
+        "awayAbbr": "UNT",
+        "homeAbbr": "UTSA",
+        "favSide": "home",
+        "favAbbr": "UTSA",
+        "spread": 7.5,
+        "totalLine": 54.5,
+        "detail": "12/5 - 8:00 PM EST · American Championship",
+        "state": "pre",
+        "completed": false
+      }
+    ]
   }
 }
