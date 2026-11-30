@@ -1,7 +1,7 @@
 {
   "league": "Sexy 6",
   "season": 2026,
-  "updatedAt": 1796071347499,
+  "updatedAt": 1796071295487,
   "slates": {
     "0": [
       {
@@ -76,9 +76,9 @@
       },
       {
         "id": "401864494",
-        "away": "San José State",
+        "away": "San Jos\u00e9 State",
         "home": "USC",
-        "awayName": "San José State",
+        "awayName": "San Jos\u00e9 State",
         "homeName": "USC",
         "awayAbbr": "SJSU",
         "homeAbbr": "USC",
@@ -1183,86 +1183,6 @@
         "totalLine": 41.5,
         "detail": "11/28 - 4:15 PM EST",
         "date": "2026-11-28T21:15Z"
-      }
-    ],
-    "14": [
-      {
-        "id": "401869533",
-        "away": "Texas Tech",
-        "home": "Utah",
-        "awayName": "Texas Tech",
-        "homeName": "Utah",
-        "awayAbbr": "TTU",
-        "homeAbbr": "UTAH",
-        "favSide": "home",
-        "spread": 2.5,
-        "totalLine": 61.5,
-        "detail": "12/4 - 8:00 PM EST · Big 12 Championship"
-      },
-      {
-        "id": "401858318",
-        "away": "Wake Forest",
-        "home": "Miami",
-        "awayName": "Wake Forest",
-        "homeName": "Miami",
-        "awayAbbr": "WAKE",
-        "homeAbbr": "MIA",
-        "favSide": "home",
-        "spread": 3.5,
-        "totalLine": 58.5,
-        "detail": "12/5 - 12:00 PM EST · ACC Championship"
-      },
-      {
-        "id": "401869545",
-        "away": "Texas",
-        "home": "Georgia",
-        "awayName": "Texas",
-        "homeName": "Georgia",
-        "awayAbbr": "TEX",
-        "homeAbbr": "UGA",
-        "favSide": "home",
-        "spread": 9.5,
-        "totalLine": 44.5,
-        "detail": "12/5 - 4:00 PM EST · SEC Championship"
-      },
-      {
-        "id": "401869534",
-        "away": "Indiana",
-        "home": "UCLA",
-        "awayName": "Indiana",
-        "homeName": "UCLA",
-        "awayAbbr": "IU",
-        "homeAbbr": "UCLA",
-        "favSide": "away",
-        "spread": 14,
-        "totalLine": 38.5,
-        "detail": "12/5 - 8:00 PM EST · Big Ten Championship"
-      },
-      {
-        "id": "401869532",
-        "away": "North Texas",
-        "home": "UTSA",
-        "awayName": "North Texas",
-        "homeName": "UTSA",
-        "awayAbbr": "UNT",
-        "homeAbbr": "UTSA",
-        "favSide": "home",
-        "spread": 7.5,
-        "totalLine": 54.5,
-        "detail": "12/5 - 8:00 PM EST · American Championship"
-      },
-      {
-        "id": "401869542",
-        "away": "San Diego State",
-        "home": "Boise State",
-        "awayName": "San Diego State",
-        "homeName": "Boise State",
-        "awayAbbr": "SDSU",
-        "homeAbbr": "BOIS",
-        "favSide": "home",
-        "spread": 16.5,
-        "totalLine": 57.5,
-        "detail": "12/4 - 8:00 PM EST · Pac-12 Championship"
       }
     ]
   },
@@ -11821,16 +11741,6 @@
       "homeAbbr": "VT",
       "week": 13
     },
-    "401858318": {
-      "spread": 3.5,
-      "favAbbr": "MIA",
-      "favSide": "home",
-      "away": "Wake Forest",
-      "home": "Miami",
-      "awayAbbr": "WAKE",
-      "homeAbbr": "MIA",
-      "week": 14
-    },
     "401858422": {
       "spread": 42.5,
       "favAbbr": "MINN",
@@ -13106,7 +13016,7 @@
       "favAbbr": "FRES",
       "favSide": "away",
       "away": "Fresno State",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "FRES",
       "homeAbbr": "SJSU",
       "week": 3
@@ -14373,7 +14283,7 @@
     "401864494": {
       "spread": 37.5,
       "favAbbr": "USC",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "USC",
       "awayAbbr": "SJSU",
       "homeAbbr": "USC",
@@ -14383,7 +14293,7 @@
       "spread": 3,
       "favAbbr": "EMU",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Eastern Michigan",
       "awayAbbr": "SJSU",
       "homeAbbr": "EMU",
@@ -14464,7 +14374,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Cal Poly",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "CP",
       "homeAbbr": "SJSU",
       "week": 2
@@ -14553,7 +14463,7 @@
       "spread": 2.5,
       "favAbbr": "HAW",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Hawai'i",
       "awayAbbr": "SJSU",
       "homeAbbr": "HAW",
@@ -14614,7 +14524,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Wyoming",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "WYO",
       "homeAbbr": "SJSU",
       "week": 6
@@ -14653,7 +14563,7 @@
       "spread": 7,
       "favAbbr": "SJSU",
       "favSide": "away",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "UTEP",
       "awayAbbr": "SJSU",
       "homeAbbr": "UTEP",
@@ -14703,7 +14613,7 @@
       "spread": 5.5,
       "favAbbr": "NEV",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Nevada",
       "awayAbbr": "SJSU",
       "homeAbbr": "NEV",
@@ -14714,7 +14624,7 @@
       "favAbbr": "UNM",
       "favSide": "away",
       "away": "New Mexico",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "UNM",
       "homeAbbr": "SJSU",
       "week": 9
@@ -14764,7 +14674,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Northern Illinois",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "NIU",
       "homeAbbr": "SJSU",
       "week": 10
@@ -14803,7 +14713,7 @@
       "spread": 12.5,
       "favAbbr": "AFA",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Air Force",
       "awayAbbr": "SJSU",
       "homeAbbr": "AFA",
@@ -14864,7 +14774,7 @@
       "favAbbr": "NDSU",
       "favSide": "away",
       "away": "North Dakota State",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "NDSU",
       "homeAbbr": "SJSU",
       "week": 13
@@ -15806,86 +15716,6 @@
       "homeAbbr": "UL",
       "week": 1
     },
-    "401869532": {
-      "spread": 7.5,
-      "favAbbr": "UTSA",
-      "favSide": "home",
-      "away": "North Texas",
-      "home": "UTSA",
-      "awayAbbr": "UNT",
-      "homeAbbr": "UTSA",
-      "week": 14
-    },
-    "401869533": {
-      "spread": 2.5,
-      "favAbbr": "UTAH",
-      "favSide": "home",
-      "away": "Texas Tech",
-      "home": "Utah",
-      "awayAbbr": "TTU",
-      "homeAbbr": "UTAH",
-      "week": 14
-    },
-    "401869534": {
-      "spread": 14,
-      "favAbbr": "IU",
-      "favSide": "away",
-      "away": "Indiana",
-      "home": "UCLA",
-      "awayAbbr": "IU",
-      "homeAbbr": "UCLA",
-      "week": 14
-    },
-    "401869535": {
-      "spread": 13.5,
-      "favAbbr": "LIB",
-      "favSide": "home",
-      "away": "Jacksonville State",
-      "home": "Liberty",
-      "awayAbbr": "JXST",
-      "homeAbbr": "LIB",
-      "week": 14
-    },
-    "401869536": {
-      "spread": 7.5,
-      "favAbbr": "TOL",
-      "favSide": "away",
-      "away": "Toledo",
-      "home": "Buffalo",
-      "awayAbbr": "TOL",
-      "homeAbbr": "BUFF",
-      "week": 14
-    },
-    "401869542": {
-      "spread": 16.5,
-      "favAbbr": "BOIS",
-      "favSide": "home",
-      "away": "San Diego State",
-      "home": "Boise State",
-      "awayAbbr": "SDSU",
-      "homeAbbr": "BOIS",
-      "week": 14
-    },
-    "401869545": {
-      "spread": 9.5,
-      "favAbbr": "UGA",
-      "favSide": "home",
-      "away": "Texas",
-      "home": "Georgia",
-      "awayAbbr": "TEX",
-      "homeAbbr": "UGA",
-      "week": 14
-    },
-    "401869546": {
-      "spread": 3,
-      "favAbbr": "GASO",
-      "favSide": "home",
-      "away": "Louisiana Tech",
-      "home": "Georgia Southern",
-      "awayAbbr": "LT",
-      "homeAbbr": "GASO",
-      "week": 14
-    },
     "401869842": {
       "spread": 1.5,
       "favAbbr": "LT",
@@ -16726,14 +16556,104 @@
       "homeAbbr": "ODU",
       "week": 13
     },
+    "401869535": {
+      "spread": 13.5,
+      "favAbbr": "LIB",
+      "favSide": "home",
+      "away": "Jacksonville State",
+      "home": "Liberty",
+      "awayAbbr": "JXST",
+      "homeAbbr": "LIB",
+      "week": 14
+    },
+    "401869546": {
+      "spread": 3.0,
+      "favAbbr": "GASO",
+      "favSide": "home",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
+      "awayAbbr": "LT",
+      "homeAbbr": "GASO",
+      "week": 14
+    },
+    "401869533": {
+      "spread": 2.5,
+      "favAbbr": "UTAH",
+      "favSide": "home",
+      "away": "Texas Tech",
+      "home": "Utah",
+      "awayAbbr": "TTU",
+      "homeAbbr": "UTAH",
+      "week": 14
+    },
+    "401869542": {
+      "spread": 16.5,
+      "favAbbr": "BOIS",
+      "favSide": "home",
+      "away": "San Diego State",
+      "home": "Boise State",
+      "awayAbbr": "SDSU",
+      "homeAbbr": "BOIS",
+      "week": 14
+    },
     "401874049": {
-      "spread": 7,
+      "spread": 7.0,
       "favAbbr": "UNM",
       "favSide": "home",
       "away": "North Dakota State",
       "home": "New Mexico",
       "awayAbbr": "NDSU",
       "homeAbbr": "UNM",
+      "week": 14
+    },
+    "401858318": {
+      "spread": 3.5,
+      "favAbbr": "MIA",
+      "favSide": "home",
+      "away": "Wake Forest",
+      "home": "Miami",
+      "awayAbbr": "WAKE",
+      "homeAbbr": "MIA",
+      "week": 14
+    },
+    "401869536": {
+      "spread": 7.5,
+      "favAbbr": "TOL",
+      "favSide": "away",
+      "away": "Toledo",
+      "home": "Buffalo",
+      "awayAbbr": "TOL",
+      "homeAbbr": "BUFF",
+      "week": 14
+    },
+    "401869545": {
+      "spread": 9.5,
+      "favAbbr": "UGA",
+      "favSide": "home",
+      "away": "Texas",
+      "home": "Georgia",
+      "awayAbbr": "TEX",
+      "homeAbbr": "UGA",
+      "week": 14
+    },
+    "401869534": {
+      "spread": 14.0,
+      "favAbbr": "IU",
+      "favSide": "away",
+      "away": "Indiana",
+      "home": "UCLA",
+      "awayAbbr": "IU",
+      "homeAbbr": "UCLA",
+      "week": 14
+    },
+    "401869532": {
+      "spread": 7.5,
+      "favAbbr": "UTSA",
+      "favSide": "home",
+      "away": "North Texas",
+      "home": "UTSA",
+      "awayAbbr": "UNT",
+      "homeAbbr": "UTSA",
       "week": 14
     }
   },
@@ -16752,7 +16672,7 @@
         "favAbbr": "LIB",
         "spread": 13.5,
         "totalLine": 51.5,
-        "detail": "12/4 - 6:00 PM EST · Conference USA Championship",
+        "detail": "12/4 - 6:00 PM EST \u00b7 Conference USA Championship",
         "state": "pre",
         "completed": false
       },
@@ -16767,9 +16687,9 @@
         "homeAbbr": "GASO",
         "favSide": "home",
         "favAbbr": "GASO",
-        "spread": 3,
+        "spread": 3.0,
         "totalLine": 52.5,
-        "detail": "12/4 - 7:00 PM EST · Sun Belt Championship",
+        "detail": "12/4 - 7:00 PM EST \u00b7 Sun Belt Championship",
         "state": "pre",
         "completed": false
       },
@@ -16786,7 +16706,7 @@
         "favAbbr": "UTAH",
         "spread": 2.5,
         "totalLine": 61.5,
-        "detail": "12/4 - 8:00 PM EST · Big 12 Championship",
+        "detail": "12/4 - 8:00 PM EST \u00b7 Big 12 Championship",
         "state": "pre",
         "completed": false
       },
@@ -16803,7 +16723,7 @@
         "favAbbr": "BOIS",
         "spread": 16.5,
         "totalLine": 57.5,
-        "detail": "12/4 - 8:00 PM EST · Pac-12 Championship",
+        "detail": "12/4 - 8:00 PM EST \u00b7 Pac-12 Championship",
         "state": "pre",
         "completed": false
       },
@@ -16818,9 +16738,9 @@
         "homeAbbr": "UNM",
         "favSide": "home",
         "favAbbr": "UNM",
-        "spread": 7,
+        "spread": 7.0,
         "totalLine": 40.5,
-        "detail": "12/4 - 9:00 PM EST · Mountain West Championship",
+        "detail": "12/4 - 9:00 PM EST \u00b7 Mountain West Championship",
         "state": "pre",
         "completed": false
       },
@@ -16837,7 +16757,7 @@
         "favAbbr": "MIA",
         "spread": 3.5,
         "totalLine": 58.5,
-        "detail": "12/5 - 12:00 PM EST · ACC Championship",
+        "detail": "12/5 - 12:00 PM EST \u00b7 ACC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16854,7 +16774,7 @@
         "favAbbr": "TOL",
         "spread": 7.5,
         "totalLine": 49.5,
-        "detail": "12/5 - 12:00 PM EST · MAC Championship",
+        "detail": "12/5 - 12:00 PM EST \u00b7 MAC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16871,7 +16791,7 @@
         "favAbbr": "UGA",
         "spread": 9.5,
         "totalLine": 44.5,
-        "detail": "12/5 - 4:00 PM EST · SEC Championship",
+        "detail": "12/5 - 4:00 PM EST \u00b7 SEC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16886,9 +16806,9 @@
         "homeAbbr": "UCLA",
         "favSide": "away",
         "favAbbr": "IU",
-        "spread": 14,
+        "spread": 14.0,
         "totalLine": 38.5,
-        "detail": "12/5 - 8:00 PM EST · Big Ten Championship",
+        "detail": "12/5 - 8:00 PM EST \u00b7 Big Ten Championship",
         "state": "pre",
         "completed": false
       },
@@ -16905,7 +16825,7 @@
         "favAbbr": "UTSA",
         "spread": 7.5,
         "totalLine": 54.5,
-        "detail": "12/5 - 8:00 PM EST · American Championship",
+        "detail": "12/5 - 8:00 PM EST \u00b7 American Championship",
         "state": "pre",
         "completed": false
       }

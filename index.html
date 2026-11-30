@@ -700,7 +700,7 @@ class Component extends DCLogic {
     });
     this.state = {
       tab: 'week', week: 0, editorOpen: false, warn: '', feed: 'idle',
-      pool: [], scores: {}, poolNote: '', updatedAt: 0, remoteAt: 0, exported: '', lastDogs: [], lastDogsWeek: null, lastDogsReason: '', lines: {},
+      pool: [], pools: {}, scores: {}, poolNote: '', updatedAt: 0, remoteAt: 0, exported: '', lastDogs: [], lastDogsWeek: null, lastDogsReason: '', lines: {},
       slates: {}, picks: {}, sdogs: {}, wt: wt, wtVersion: WT_VERSION, wtPicks: {}, locks: {},
       form: { away: '', home: '', fav: 'home', spread: '', total: '' }
     };
@@ -782,7 +782,14 @@ class Component extends DCLogic {
       if (!res.ok) return;
       const remote = await res.json();
       const localAt = (local && local.updatedAt) || 0;
-      this.setState({ remoteAt: remote.updatedAt || 0 });
+      // Saved game lists always come from the published file, whichever copy of the picks is newer.
+      const pools = Object.assign({}, this.state.pools || {}, remote.pools || {});
+      this.setState({ remoteAt: remote.updatedAt || 0, pools: pools }, () => {
+        const saved = pools[this.state.week] || [];
+        if (this.state.feed === 'off' && !this.state.pool.length && saved.length) {
+          this.setState({ pool: saved, poolNote: saved.length + ' games loaded from the saved list (live feed unavailable).' });
+        }
+      });
       if ((remote.updatedAt || 0) > localAt) {
         this.setState({
           slates: remote.slates || {}, picks: remote.picks || {}, sdogs: remote.sdogs || {},
@@ -798,7 +805,7 @@ class Component extends DCLogic {
     return {
       league: 'Sexy 6', season: 2026, updatedAt: Date.now(),
       slates: s.slates, picks: s.picks, sdogs: s.sdogs,
-      wt: s.wt, wtPicks: s.wtPicks, locks: s.locks, scores: s.scores, lines: s.lines
+      wt: s.wt, wtPicks: s.wtPicks, locks: s.locks, scores: s.scores, lines: s.lines, pools: s.pools || {}
     };
   }
   exportLeague() {
@@ -833,7 +840,7 @@ class Component extends DCLogic {
         localStorage.setItem(KEY, JSON.stringify({
           updatedAt: s.updatedAt, lines: s.lines, wtVersion: s.wtVersion,
           tab: s.tab, week: s.week, slates: s.slates, picks: s.picks,
-          sdogs: s.sdogs, wt: s.wt, wtPicks: s.wtPicks, scores: s.scores, locks: s.locks
+          sdogs: s.sdogs, wt: s.wt, wtPicks: s.wtPicks, scores: s.scores, locks: s.locks, pools: s.pools
         }));
       } catch (e) {}
     });
@@ -974,7 +981,11 @@ class Component extends DCLogic {
       if (this.canEdit()) this.save(patch); else this.setState(patch);
       this.fetchPrevDogs(w);
     } catch (e) {
-      this.setState({ feed: 'off' });
+      // No live feed (e.g. hosted where ESPN is unreachable): fall back to the game list saved in league.json.
+      const saved = ((this.state.pools || {})[this.state.week]) || [];
+      this.setState(saved.length
+        ? { feed: 'off', pool: saved, poolNote: saved.length + ' games loaded from the saved list (live feed unavailable).' }
+        : { feed: 'off' });
     }
   }
 
@@ -1454,18 +1465,18 @@ class Component extends DCLogic {
       const s = this.seasonTally(p.name);
       const wt = this.wtTally(p.name);
       const live = this.weekTally(st.week, p.name, true);
-      return { p: p, s: s, wt: wt, live: live };
-    }).sort((a, b) => b.s.pts - a.s.pts || b.s.w - a.s.w);
+      return { p: p, s: s, wt: wt, live: live, total: s.pts + wt.hit };
+    }).sort((a, b) => b.total - a.total || b.s.w - a.s.w);
     const tags = ['Sitting on the throne', 'Within striking distance', 'Talking a big game'];
     const board = ranked.map((r, i) => ({
       rank: i + 1, name: r.p.name, color: r.p.color,
       rankColor: i === 0 ? '#E8B84B' : '#3A414A',
       bg: i === 0 ? 'linear-gradient(90deg, rgba(232,184,75,0.07) 0%, #0F1216 45%)' : '#0F1216',
-      tag: ranked[0].s.pts === 0 ? (rings[r.p.name] ? rings[r.p.name] + '× champ' : 'Still ringless') : tags[i],
-      pts: r.s.pts, record: this.recStr(r.s),
+      tag: ranked[0].total === 0 ? (rings[r.p.name] ? rings[r.p.name] + '× champ' : 'Still ringless') : tags[i],
+      pts: r.total, record: this.recStr(r.s),
       liveNote: r.live.pts ? 'in play this week: ' + r.live.pts + ' pts' : '',
       sd: this.sdRecStr(r.s) + ' · ' + r.s.sdPts + ' pts',
-      wt: r.wt.hit + '/' + (r.wt.hit + r.wt.miss + r.wt.alive) + ' hit',
+      wt: r.wt.hit + '/' + (r.wt.hit + r.wt.miss + r.wt.alive) + ' hit · ' + r.wt.hit + ' pts (picks ' + r.s.pts + ')',
       rings: rings[r.p.name] || 0
     }));
     const wtPicked = PLAYERS.map(p => {
@@ -1476,7 +1487,14 @@ class Component extends DCLogic {
     });
     const missing = wtPicked.filter(x => x.n < 8);
     const notes = [
-      { label: 'Season status', value: 'Preseason', sub: 'Slate posts when week 1 lines drop.' },
+      (() => {
+        const rows = [].concat(...Object.keys(st.wt).map(c => st.wt[c] || []));
+        const done = rows.length && rows.every(r => { const m = /^(\d+)\s*-\s*(\d+)$/.exec((r.rec || '').trim()); return m && (+m[1] + +m[2]) >= REG_GAMES; });
+        const wks = this.weeks();
+        if (done) return { label: 'Season status', value: 'Regular season final', sub: 'Win totals are settled and counted in the standings: 1 point per hit.' };
+        if (wks.length) return { label: 'Season status', value: 'Week ' + wks[wks.length - 1] + ' in the books', sub: 'Win totals count once the regular season ends.' };
+        return { label: 'Season status', value: 'Preseason', sub: 'Slate posts when week 1 lines drop.' };
+      })(),
       { label: 'Win totals locked', value: missing.length ? missing.map(m => m.name + ' ' + m.n + '/8').join(' · ') : 'All 24 in', sub: missing.length ? 'Eight picks each. Get them in before kickoff.' : 'Futures are locked. No takebacks.' },
       { label: 'Defending champ', value: 'Adam', sub: 'Shaq took year one. Matt is still ringless.' }
     ];
