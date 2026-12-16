@@ -1,7 +1,7 @@
 {
   "league": "Sexy 6",
   "season": 2026,
-  "updatedAt": 1796224340138,
+  "updatedAt": 1797440228464,
   "slates": {
     "0": [
       {
@@ -76,9 +76,9 @@
       },
       {
         "id": "401864494",
-        "away": "San José State",
+        "away": "San Jos\u00e9 State",
         "home": "USC",
-        "awayName": "San José State",
+        "awayName": "San Jos\u00e9 State",
         "homeName": "USC",
         "awayAbbr": "SJSU",
         "homeAbbr": "USC",
@@ -1264,6 +1264,222 @@
         "totalLine": 57.5,
         "detail": "12/4 - 8:00 PM EST"
       }
+    ],
+    "15": [
+      {
+        "id": "401874403",
+        "date": "2026-12-15T22:30Z",
+        "away": "Kennesaw State",
+        "home": "Tulsa",
+        "awayName": "Kennesaw State",
+        "homeName": "Tulsa",
+        "awayAbbr": "KENN",
+        "homeAbbr": "TLSA",
+        "favSide": "home",
+        "favAbbr": "TLSA",
+        "spread": 4,
+        "totalLine": 55.5,
+        "detail": "12/15 - 5:30 PM EST \u00b7 Salute to Veterans Bowl"
+      },
+      {
+        "id": "401874404",
+        "date": "2026-12-16T02:00Z",
+        "away": "Buffalo",
+        "home": "North Texas",
+        "awayName": "Buffalo",
+        "homeName": "North Texas",
+        "awayAbbr": "BUFF",
+        "homeAbbr": "UNT",
+        "favSide": "home",
+        "favAbbr": "UNT",
+        "spread": 12.5,
+        "totalLine": 56.5,
+        "detail": "12/15 - 9:00 PM EST \u00b7 Frisco Football Classic"
+      },
+      {
+        "id": "401932016",
+        "date": "2026-12-17T00:30Z",
+        "away": "South Alabama",
+        "home": "Fresno State",
+        "awayName": "South Alabama",
+        "homeName": "Fresno State",
+        "awayAbbr": "USA",
+        "homeAbbr": "FRES",
+        "favSide": "home",
+        "favAbbr": "FRES",
+        "spread": 4,
+        "totalLine": 55.5,
+        "detail": "12/16 - 7:30 PM EST \u00b7 San Juan Bowl"
+      },
+      {
+        "id": "401874405",
+        "date": "2026-12-18T16:00Z",
+        "away": "UConn",
+        "home": "Florida Atlantic",
+        "awayName": "UConn",
+        "homeName": "Florida Atlantic",
+        "awayAbbr": "CONN",
+        "homeAbbr": "FAU",
+        "favSide": "away",
+        "favAbbr": "CONN",
+        "spread": 2.5,
+        "totalLine": 65.5,
+        "detail": "12/18 - 11:00 AM EST \u00b7 Boca Raton Bowl"
+      }
+    ],
+    "16": [
+      {
+        "id": "401874406",
+        "date": "2026-12-18T19:30Z",
+        "away": "Cincinnati",
+        "home": "Alabama",
+        "awayName": "Cincinnati",
+        "homeName": "Alabama",
+        "awayAbbr": "CIN",
+        "homeAbbr": "ALA",
+        "favSide": "home",
+        "favAbbr": "ALA",
+        "spread": 14,
+        "totalLine": 54.5,
+        "detail": "12/18 - 2:30 PM EST \u00b7 Gasparilla Bowl"
+      },
+      {
+        "id": "401874295",
+        "date": "2026-12-19T01:00Z",
+        "away": "Indiana",
+        "home": "BYU",
+        "awayName": "Indiana",
+        "homeName": "BYU",
+        "awayAbbr": "IU",
+        "homeAbbr": "BYU",
+        "favSide": "away",
+        "favAbbr": "IU",
+        "spread": 1.5,
+        "totalLine": 44.5,
+        "detail": "12/18 - 8:00 PM EST \u00b7 CFP First Round"
+      },
+      {
+        "id": "401874296",
+        "date": "2026-12-19T17:00Z",
+        "away": "Iowa",
+        "home": "Tennessee",
+        "awayName": "Iowa",
+        "homeName": "Tennessee",
+        "awayAbbr": "IOWA",
+        "homeAbbr": "TENN",
+        "favSide": "home",
+        "favAbbr": "TENN",
+        "spread": 4.5,
+        "totalLine": 36.5,
+        "detail": "12/19 - 12:00 PM EST \u00b7 CFP First Round"
+      },
+      {
+        "id": "401874297",
+        "date": "2026-12-19T20:30Z",
+        "away": "Boise State",
+        "home": "Texas",
+        "awayName": "Boise State",
+        "homeName": "Texas",
+        "awayAbbr": "BOIS",
+        "homeAbbr": "TEX",
+        "favSide": "home",
+        "favAbbr": "TEX",
+        "spread": 18.5,
+        "totalLine": 51.5,
+        "detail": "12/19 - 3:30 PM EST \u00b7 CFP First Round"
+      },
+      {
+        "id": "401874298",
+        "date": "2026-12-20T00:30Z",
+        "away": "Texas Tech",
+        "home": "Miami",
+        "awayName": "Texas Tech",
+        "homeName": "Miami",
+        "awayAbbr": "TTU",
+        "homeAbbr": "MIA",
+        "favSide": "home",
+        "favAbbr": "MIA",
+        "spread": 7.5,
+        "totalLine": 62.5,
+        "detail": "12/19 - 7:30 PM EST \u00b7 CFP First Round"
+      }
+    ],
+    "17": [
+      {
+        "id": "401874407",
+        "date": "2026-12-21T16:00Z",
+        "away": "App State",
+        "home": "Middle Tennessee",
+        "awayName": "App State",
+        "homeName": "Middle Tennessee",
+        "awayAbbr": "APP",
+        "homeAbbr": "MTSU",
+        "favSide": "away",
+        "favAbbr": "APP",
+        "spread": 6,
+        "totalLine": 52.5,
+        "detail": "12/21 - 11:00 AM EST \u00b7 Myrtle Beach Bowl"
+      },
+      {
+        "id": "401874408",
+        "date": "2026-12-21T19:30Z",
+        "away": "Western Michigan",
+        "home": "Texas State",
+        "awayName": "Western Michigan",
+        "homeName": "Texas State",
+        "awayAbbr": "WMU",
+        "homeAbbr": "TXST",
+        "favSide": "home",
+        "favAbbr": "TXST",
+        "spread": 13.5,
+        "totalLine": 55.5,
+        "detail": "12/21 - 2:30 PM EST \u00b7 Famous Idaho Potato Bowl"
+      },
+      {
+        "id": "401874409",
+        "date": "2026-12-22T18:30Z",
+        "away": "Delaware",
+        "home": "Miami (OH)",
+        "awayName": "Delaware",
+        "homeName": "Miami (OH)",
+        "awayAbbr": "DEL",
+        "homeAbbr": "M-OH",
+        "favSide": "away",
+        "favAbbr": "DEL",
+        "spread": 3,
+        "totalLine": 55.5,
+        "detail": "12/22 - 1:30 PM EST \u00b7 Puerto Rico Bowl"
+      },
+      {
+        "id": "401874410",
+        "date": "2026-12-22T22:00Z",
+        "away": "Toledo",
+        "home": "Georgia Southern",
+        "awayName": "Toledo",
+        "homeName": "Georgia Southern",
+        "awayAbbr": "TOL",
+        "homeAbbr": "GASO",
+        "favSide": "home",
+        "favAbbr": "GASO",
+        "spread": 10.5,
+        "totalLine": 52.5,
+        "detail": "12/22 - 5:00 PM EST \u00b7 Cure Bowl"
+      },
+      {
+        "id": "401874411",
+        "date": "2026-12-23T01:30Z",
+        "away": "Arizona State",
+        "home": "Washington",
+        "awayName": "Arizona State",
+        "homeName": "Washington",
+        "awayAbbr": "ASU",
+        "homeAbbr": "WASH",
+        "favSide": "home",
+        "favAbbr": "WASH",
+        "spread": 6,
+        "totalLine": 50.5,
+        "detail": "12/22 - 8:30 PM EST \u00b7 Independence Bowl"
+      }
     ]
   },
   "picks": {
@@ -1545,6 +1761,46 @@
         "over": "401856761",
         "dog": "401858543",
         "fav": "401856763"
+      }
+    },
+    "14": {
+      "Adam": {
+        "over": "401869532",
+        "under": "401869534",
+        "dog": "401869534",
+        "fav": "401869542"
+      },
+      "Matt": {
+        "fav": "401869534",
+        "dog": "401869545",
+        "over": "401869533",
+        "under": "401858318"
+      },
+      "Shaq": {
+        "fav": "401869533",
+        "dog": "401869532",
+        "over": "401858318",
+        "under": "401869545"
+      }
+    },
+    "15": {
+      "Adam": {
+        "fav": "401874403",
+        "under": "401874404",
+        "over": "401874403",
+        "dog": "401932016"
+      },
+      "Matt": {
+        "dog": "401874405",
+        "fav": "401874404",
+        "over": "401874405",
+        "under": "401932016"
+      },
+      "Shaq": {
+        "dog": "401874404",
+        "fav": "401932016",
+        "under": "401874405",
+        "over": "401874404"
       }
     }
   },
@@ -1859,6 +2115,32 @@
         "label": "Arkansas +20.5",
         "team": "Arkansas",
         "opp": "Texas"
+      }
+    },
+    "13": {
+      "Adam": {
+        "gameId": "401856756",
+        "side": "home",
+        "spread": 11.5,
+        "label": "Texas A&M +11.5",
+        "team": "Texas A&M",
+        "opp": "Texas"
+      },
+      "Shaq": {
+        "gameId": "401862842",
+        "side": "home",
+        "spread": 16.5,
+        "label": "Charlotte +16.5",
+        "team": "Charlotte",
+        "opp": "Navy"
+      },
+      "Matt": {
+        "gameId": "401862838",
+        "side": "away",
+        "spread": 19.5,
+        "label": "Temple +19.5",
+        "team": "Temple",
+        "opp": "Memphis"
       }
     }
   },
@@ -2332,7 +2614,10 @@
   },
   "locks": {
     "0": true,
-    "12": true
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true
   },
   "scores": {
     "401856634": {
@@ -8564,6 +8849,90 @@
       "done": true,
       "detail": "Final",
       "state": "post"
+    },
+    "401858318": {
+      "a": 34,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869532": {
+      "a": 38,
+      "h": 39,
+      "done": true,
+      "detail": "Final/OT",
+      "state": "post"
+    },
+    "401869533": {
+      "a": 33,
+      "h": 34,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869534": {
+      "a": 21,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869535": {
+      "a": 20,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869536": {
+      "a": 17,
+      "h": 16,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869542": {
+      "a": 17,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869545": {
+      "a": 17,
+      "h": 34,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401869546": {
+      "a": 17,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874049": {
+      "a": 27,
+      "h": 30,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874403": {
+      "a": 23,
+      "h": 29,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874404": {
+      "a": 35,
+      "h": 44,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
     }
   },
   "lines": {
@@ -13079,7 +13448,7 @@
       "favAbbr": "FRES",
       "favSide": "away",
       "away": "Fresno State",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "FRES",
       "homeAbbr": "SJSU",
       "week": 3
@@ -14346,7 +14715,7 @@
     "401864494": {
       "spread": 37.5,
       "favAbbr": "USC",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "USC",
       "awayAbbr": "SJSU",
       "homeAbbr": "USC",
@@ -14356,7 +14725,7 @@
       "spread": 3,
       "favAbbr": "EMU",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Eastern Michigan",
       "awayAbbr": "SJSU",
       "homeAbbr": "EMU",
@@ -14437,7 +14806,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Cal Poly",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "CP",
       "homeAbbr": "SJSU",
       "week": 2
@@ -14526,7 +14895,7 @@
       "spread": 2.5,
       "favAbbr": "HAW",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Hawai'i",
       "awayAbbr": "SJSU",
       "homeAbbr": "HAW",
@@ -14587,7 +14956,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Wyoming",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "WYO",
       "homeAbbr": "SJSU",
       "week": 6
@@ -14626,7 +14995,7 @@
       "spread": 7,
       "favAbbr": "SJSU",
       "favSide": "away",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "UTEP",
       "awayAbbr": "SJSU",
       "homeAbbr": "UTEP",
@@ -14676,7 +15045,7 @@
       "spread": 5.5,
       "favAbbr": "NEV",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Nevada",
       "awayAbbr": "SJSU",
       "homeAbbr": "NEV",
@@ -14687,7 +15056,7 @@
       "favAbbr": "UNM",
       "favSide": "away",
       "away": "New Mexico",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "UNM",
       "homeAbbr": "SJSU",
       "week": 9
@@ -14737,7 +15106,7 @@
       "favAbbr": "SJSU",
       "favSide": "home",
       "away": "Northern Illinois",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "NIU",
       "homeAbbr": "SJSU",
       "week": 10
@@ -14776,7 +15145,7 @@
       "spread": 12.5,
       "favAbbr": "AFA",
       "favSide": "home",
-      "away": "San José State",
+      "away": "San Jos\u00e9 State",
       "home": "Air Force",
       "awayAbbr": "SJSU",
       "homeAbbr": "AFA",
@@ -14837,7 +15206,7 @@
       "favAbbr": "NDSU",
       "favSide": "away",
       "away": "North Dakota State",
-      "home": "San José State",
+      "home": "San Jos\u00e9 State",
       "awayAbbr": "NDSU",
       "homeAbbr": "SJSU",
       "week": 13
@@ -16725,7 +17094,7 @@
         "favAbbr": "LIB",
         "spread": 13.5,
         "totalLine": 51.5,
-        "detail": "12/4 - 6:00 PM EST · Conference USA Championship",
+        "detail": "12/4 - 6:00 PM EST \u00b7 Conference USA Championship",
         "state": "pre",
         "completed": false
       },
@@ -16740,9 +17109,9 @@
         "homeAbbr": "GASO",
         "favSide": "home",
         "favAbbr": "GASO",
-        "spread": 3,
+        "spread": 3.0,
         "totalLine": 52.5,
-        "detail": "12/4 - 7:00 PM EST · Sun Belt Championship",
+        "detail": "12/4 - 7:00 PM EST \u00b7 Sun Belt Championship",
         "state": "pre",
         "completed": false
       },
@@ -16759,7 +17128,7 @@
         "favAbbr": "UTAH",
         "spread": 2.5,
         "totalLine": 61.5,
-        "detail": "12/4 - 8:00 PM EST · Big 12 Championship",
+        "detail": "12/4 - 8:00 PM EST \u00b7 Big 12 Championship",
         "state": "pre",
         "completed": false
       },
@@ -16776,7 +17145,7 @@
         "favAbbr": "BOIS",
         "spread": 16.5,
         "totalLine": 57.5,
-        "detail": "12/4 - 8:00 PM EST · Pac-12 Championship",
+        "detail": "12/4 - 8:00 PM EST \u00b7 Pac-12 Championship",
         "state": "pre",
         "completed": false
       },
@@ -16791,9 +17160,9 @@
         "homeAbbr": "UNM",
         "favSide": "home",
         "favAbbr": "UNM",
-        "spread": 7,
+        "spread": 7.0,
         "totalLine": 40.5,
-        "detail": "12/4 - 9:00 PM EST · Mountain West Championship",
+        "detail": "12/4 - 9:00 PM EST \u00b7 Mountain West Championship",
         "state": "pre",
         "completed": false
       },
@@ -16810,7 +17179,7 @@
         "favAbbr": "MIA",
         "spread": 3.5,
         "totalLine": 58.5,
-        "detail": "12/5 - 12:00 PM EST · ACC Championship",
+        "detail": "12/5 - 12:00 PM EST \u00b7 ACC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16827,7 +17196,7 @@
         "favAbbr": "TOL",
         "spread": 7.5,
         "totalLine": 49.5,
-        "detail": "12/5 - 12:00 PM EST · MAC Championship",
+        "detail": "12/5 - 12:00 PM EST \u00b7 MAC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16844,7 +17213,7 @@
         "favAbbr": "UGA",
         "spread": 9.5,
         "totalLine": 44.5,
-        "detail": "12/5 - 4:00 PM EST · SEC Championship",
+        "detail": "12/5 - 4:00 PM EST \u00b7 SEC Championship",
         "state": "pre",
         "completed": false
       },
@@ -16859,9 +17228,9 @@
         "homeAbbr": "UCLA",
         "favSide": "away",
         "favAbbr": "IU",
-        "spread": 14,
+        "spread": 14.0,
         "totalLine": 38.5,
-        "detail": "12/5 - 8:00 PM EST · Big Ten Championship",
+        "detail": "12/5 - 8:00 PM EST \u00b7 Big Ten Championship",
         "state": "pre",
         "completed": false
       },
@@ -16878,9 +17247,239 @@
         "favAbbr": "UTSA",
         "spread": 7.5,
         "totalLine": 54.5,
-        "detail": "12/5 - 8:00 PM EST · American Championship",
+        "detail": "12/5 - 8:00 PM EST \u00b7 American Championship",
         "state": "pre",
         "completed": false
+      }
+    ],
+    "15": [
+      {
+        "id": "401874403",
+        "date": "2026-12-15T22:30Z",
+        "away": "Kennesaw State",
+        "home": "Tulsa",
+        "awayName": "Kennesaw State",
+        "homeName": "Tulsa",
+        "awayAbbr": "KENN",
+        "homeAbbr": "TLSA",
+        "favSide": "home",
+        "favAbbr": "TLSA",
+        "spread": 4,
+        "totalLine": 55.5,
+        "detail": "12/15 - 5:30 PM EST \u00b7 Salute to Veterans Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874404",
+        "date": "2026-12-16T02:00Z",
+        "away": "Buffalo",
+        "home": "North Texas",
+        "awayName": "Buffalo",
+        "homeName": "North Texas",
+        "awayAbbr": "BUFF",
+        "homeAbbr": "UNT",
+        "favSide": "home",
+        "favAbbr": "UNT",
+        "spread": 12.5,
+        "totalLine": 56.5,
+        "detail": "12/15 - 9:00 PM EST \u00b7 Frisco Football Classic",
+        "state": "pre"
+      },
+      {
+        "id": "401932016",
+        "date": "2026-12-17T00:30Z",
+        "away": "South Alabama",
+        "home": "Fresno State",
+        "awayName": "South Alabama",
+        "homeName": "Fresno State",
+        "awayAbbr": "USA",
+        "homeAbbr": "FRES",
+        "favSide": "home",
+        "favAbbr": "FRES",
+        "spread": 4,
+        "totalLine": 55.5,
+        "detail": "12/16 - 7:30 PM EST \u00b7 San Juan Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874405",
+        "date": "2026-12-18T16:00Z",
+        "away": "UConn",
+        "home": "Florida Atlantic",
+        "awayName": "UConn",
+        "homeName": "Florida Atlantic",
+        "awayAbbr": "CONN",
+        "homeAbbr": "FAU",
+        "favSide": "away",
+        "favAbbr": "CONN",
+        "spread": 2.5,
+        "totalLine": 65.5,
+        "detail": "12/18 - 11:00 AM EST \u00b7 Boca Raton Bowl",
+        "state": "pre"
+      }
+    ],
+    "16": [
+      {
+        "id": "401874406",
+        "date": "2026-12-18T19:30Z",
+        "away": "Cincinnati",
+        "home": "Alabama",
+        "awayName": "Cincinnati",
+        "homeName": "Alabama",
+        "awayAbbr": "CIN",
+        "homeAbbr": "ALA",
+        "favSide": "home",
+        "favAbbr": "ALA",
+        "spread": 14,
+        "totalLine": 54.5,
+        "detail": "12/18 - 2:30 PM EST \u00b7 Gasparilla Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874295",
+        "date": "2026-12-19T01:00Z",
+        "away": "Indiana",
+        "home": "BYU",
+        "awayName": "Indiana",
+        "homeName": "BYU",
+        "awayAbbr": "IU",
+        "homeAbbr": "BYU",
+        "favSide": "away",
+        "favAbbr": "IU",
+        "spread": 1.5,
+        "totalLine": 44.5,
+        "detail": "12/18 - 8:00 PM EST \u00b7 CFP First Round",
+        "state": "pre"
+      },
+      {
+        "id": "401874296",
+        "date": "2026-12-19T17:00Z",
+        "away": "Iowa",
+        "home": "Tennessee",
+        "awayName": "Iowa",
+        "homeName": "Tennessee",
+        "awayAbbr": "IOWA",
+        "homeAbbr": "TENN",
+        "favSide": "home",
+        "favAbbr": "TENN",
+        "spread": 4.5,
+        "totalLine": 36.5,
+        "detail": "12/19 - 12:00 PM EST \u00b7 CFP First Round",
+        "state": "pre"
+      },
+      {
+        "id": "401874297",
+        "date": "2026-12-19T20:30Z",
+        "away": "Boise State",
+        "home": "Texas",
+        "awayName": "Boise State",
+        "homeName": "Texas",
+        "awayAbbr": "BOIS",
+        "homeAbbr": "TEX",
+        "favSide": "home",
+        "favAbbr": "TEX",
+        "spread": 18.5,
+        "totalLine": 51.5,
+        "detail": "12/19 - 3:30 PM EST \u00b7 CFP First Round",
+        "state": "pre"
+      },
+      {
+        "id": "401874298",
+        "date": "2026-12-20T00:30Z",
+        "away": "Texas Tech",
+        "home": "Miami",
+        "awayName": "Texas Tech",
+        "homeName": "Miami",
+        "awayAbbr": "TTU",
+        "homeAbbr": "MIA",
+        "favSide": "home",
+        "favAbbr": "MIA",
+        "spread": 7.5,
+        "totalLine": 62.5,
+        "detail": "12/19 - 7:30 PM EST \u00b7 CFP First Round",
+        "state": "pre"
+      }
+    ],
+    "17": [
+      {
+        "id": "401874407",
+        "date": "2026-12-21T16:00Z",
+        "away": "App State",
+        "home": "Middle Tennessee",
+        "awayName": "App State",
+        "homeName": "Middle Tennessee",
+        "awayAbbr": "APP",
+        "homeAbbr": "MTSU",
+        "favSide": "away",
+        "favAbbr": "APP",
+        "spread": 6,
+        "totalLine": 52.5,
+        "detail": "12/21 - 11:00 AM EST \u00b7 Myrtle Beach Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874408",
+        "date": "2026-12-21T19:30Z",
+        "away": "Western Michigan",
+        "home": "Texas State",
+        "awayName": "Western Michigan",
+        "homeName": "Texas State",
+        "awayAbbr": "WMU",
+        "homeAbbr": "TXST",
+        "favSide": "home",
+        "favAbbr": "TXST",
+        "spread": 13.5,
+        "totalLine": 55.5,
+        "detail": "12/21 - 2:30 PM EST \u00b7 Famous Idaho Potato Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874409",
+        "date": "2026-12-22T18:30Z",
+        "away": "Delaware",
+        "home": "Miami (OH)",
+        "awayName": "Delaware",
+        "homeName": "Miami (OH)",
+        "awayAbbr": "DEL",
+        "homeAbbr": "M-OH",
+        "favSide": "away",
+        "favAbbr": "DEL",
+        "spread": 3,
+        "totalLine": 55.5,
+        "detail": "12/22 - 1:30 PM EST \u00b7 Puerto Rico Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874410",
+        "date": "2026-12-22T22:00Z",
+        "away": "Toledo",
+        "home": "Georgia Southern",
+        "awayName": "Toledo",
+        "homeName": "Georgia Southern",
+        "awayAbbr": "TOL",
+        "homeAbbr": "GASO",
+        "favSide": "home",
+        "favAbbr": "GASO",
+        "spread": 10.5,
+        "totalLine": 52.5,
+        "detail": "12/22 - 5:00 PM EST \u00b7 Cure Bowl",
+        "state": "pre"
+      },
+      {
+        "id": "401874411",
+        "date": "2026-12-23T01:30Z",
+        "away": "Arizona State",
+        "home": "Washington",
+        "awayName": "Arizona State",
+        "homeName": "Washington",
+        "awayAbbr": "ASU",
+        "homeAbbr": "WASH",
+        "favSide": "home",
+        "favAbbr": "WASH",
+        "spread": 6,
+        "totalLine": 50.5,
+        "detail": "12/22 - 8:30 PM EST \u00b7 Independence Bowl",
+        "state": "pre"
       }
     ]
   }
