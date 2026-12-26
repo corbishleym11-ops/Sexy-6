@@ -1,7 +1,7 @@
 {
   "league": "Sexy 6",
   "season": 2026,
-  "updatedAt": 1797961763656,
+  "updatedAt": 1798315807146,
   "slates": {
     "0": [
       {
@@ -1508,7 +1508,7 @@
         "homeAbbr": "AFA",
         "favSide": "home",
         "favAbbr": "AFA",
-        "spread": 10.0,
+        "spread": 10,
         "totalLine": 54.5,
         "detail": "12/23 - 5:30 PM EST \u00b7 Armed Forces Bowl"
       },
@@ -1585,8 +1585,8 @@
         "homeAbbr": "NU",
         "favSide": "home",
         "favAbbr": "NU",
-        "spread": 2.5,
-        "totalLine": 42.5,
+        "spread": 3,
+        "totalLine": 44.5,
         "detail": "12/26 - 12:00 PM EST \u00b7 Pinstripe Bowl"
       },
       {
@@ -1600,8 +1600,8 @@
         "homeAbbr": "PITT",
         "favSide": "away",
         "favAbbr": "JMU",
-        "spread": 4.5,
-        "totalLine": 51.5,
+        "spread": 7.5,
+        "totalLine": 49.5,
         "detail": "12/26 - 2:00 PM EST \u00b7 Fenway Bowl"
       },
       {
@@ -1615,8 +1615,8 @@
         "homeAbbr": "UNC",
         "favSide": "home",
         "favAbbr": "UNC",
-        "spread": 6.5,
-        "totalLine": 47.5,
+        "spread": 7.5,
+        "totalLine": 46.5,
         "detail": "12/26 - 3:30 PM EST \u00b7 Duke's Mayo Bowl"
       },
       {
@@ -1631,7 +1631,7 @@
         "favSide": "away",
         "favAbbr": "MRSH",
         "spread": 3.5,
-        "totalLine": 46.5,
+        "totalLine": 43.5,
         "detail": "12/26 - 5:30 PM EST \u00b7 68 Ventures Bowl"
       },
       {
@@ -1645,7 +1645,7 @@
         "homeAbbr": "UCF",
         "favSide": "home",
         "favAbbr": "UCF",
-        "spread": 3.0,
+        "spread": 3.5,
         "totalLine": 41.5,
         "detail": "12/26 - 7:30 PM EST \u00b7 Cactus Bowl"
       }
@@ -2301,6 +2301,46 @@
         "over": "401874410",
         "dog": "401874411",
         "under": "401874411"
+      }
+    },
+    "18": {
+      "Shaq": {
+        "dog": "401874415",
+        "fav": "401874414",
+        "over": "401874413",
+        "under": "401874415"
+      },
+      "Adam": {
+        "over": "401874412",
+        "under": "401874416",
+        "fav": "401915245",
+        "dog": "401874413"
+      },
+      "Matt": {
+        "dog": "401874414",
+        "over": "401915245",
+        "under": "401874413",
+        "fav": "401874416"
+      }
+    },
+    "19": {
+      "Shaq": {
+        "fav": "401874417",
+        "dog": "401874418",
+        "over": "401874419",
+        "under": "401874422"
+      },
+      "Adam": {
+        "under": "401874418",
+        "over": "401874420",
+        "dog": "401874419",
+        "fav": "401874422"
+      },
+      "Matt": {
+        "fav": "401874419",
+        "dog": "401874422",
+        "under": "401874420",
+        "over": "401874417"
       }
     }
   },
@@ -9498,6 +9538,83 @@
       "done": true,
       "detail": "Final",
       "state": "post"
+    },
+    "401874409": {
+      "a": 9,
+      "h": 28,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874410": {
+      "a": 13,
+      "h": 21,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874411": {
+      "a": 23,
+      "h": 41,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874412": {
+      "a": 31,
+      "h": 25,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874413": {
+      "a": 7,
+      "h": 31,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874414": {
+      "a": 20,
+      "h": 34,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874415": {
+      "a": 34,
+      "h": 26,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874416": {
+      "a": 25,
+      "h": 47,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401915245": {
+      "a": 50,
+      "h": 35,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874417": {
+      "a": 14,
+      "h": 20,
+      "done": false,
+      "detail": "1:21 - 4th",
+      "state": "in"
+    },
+    "401874418": {
+      "a": 7,
+      "h": 7,
+      "done": false,
+      "detail": "11:34 - 2nd",
+      "state": "in"
     }
   },
   "lines": {
@@ -18075,7 +18192,7 @@
         "homeAbbr": "AFA",
         "favSide": "home",
         "favAbbr": "AFA",
-        "spread": 10.0,
+        "spread": 10,
         "totalLine": 54.5,
         "detail": "12/23 - 5:30 PM EST \u00b7 Armed Forces Bowl",
         "state": "pre"
@@ -18157,8 +18274,8 @@
         "homeAbbr": "NU",
         "favSide": "home",
         "favAbbr": "NU",
-        "spread": 2.5,
-        "totalLine": 42.5,
+        "spread": 3,
+        "totalLine": 44.5,
         "detail": "12/26 - 12:00 PM EST \u00b7 Pinstripe Bowl",
         "state": "pre"
       },
@@ -18173,8 +18290,8 @@
         "homeAbbr": "PITT",
         "favSide": "away",
         "favAbbr": "JMU",
-        "spread": 4.5,
-        "totalLine": 51.5,
+        "spread": 7.5,
+        "totalLine": 49.5,
         "detail": "12/26 - 2:00 PM EST \u00b7 Fenway Bowl",
         "state": "pre"
       },
@@ -18189,8 +18306,8 @@
         "homeAbbr": "UNC",
         "favSide": "home",
         "favAbbr": "UNC",
-        "spread": 6.5,
-        "totalLine": 47.5,
+        "spread": 7.5,
+        "totalLine": 46.5,
         "detail": "12/26 - 3:30 PM EST \u00b7 Duke's Mayo Bowl",
         "state": "pre"
       },
@@ -18206,7 +18323,7 @@
         "favSide": "away",
         "favAbbr": "MRSH",
         "spread": 3.5,
-        "totalLine": 46.5,
+        "totalLine": 43.5,
         "detail": "12/26 - 5:30 PM EST \u00b7 68 Ventures Bowl",
         "state": "pre"
       },
@@ -18221,7 +18338,7 @@
         "homeAbbr": "UCF",
         "favSide": "home",
         "favAbbr": "UCF",
-        "spread": 3.0,
+        "spread": 3.5,
         "totalLine": 41.5,
         "detail": "12/26 - 7:30 PM EST \u00b7 Cactus Bowl",
         "state": "pre"
