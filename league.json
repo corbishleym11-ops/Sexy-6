@@ -1,7 +1,7 @@
 {
   "league": "Sexy 6",
   "season": 2026,
-  "updatedAt": 1798315807146,
+  "updatedAt": 1798471206811,
   "slates": {
     "0": [
       {
@@ -1660,10 +1660,10 @@
         "homeName": "Virginia Tech",
         "awayAbbr": "ARMY",
         "homeAbbr": "VT",
-        "favSide": "home",
-        "favAbbr": "VT",
-        "spread": 2.5,
-        "totalLine": 49.5,
+        "favSide": "away",
+        "favAbbr": "ARMY",
+        "spread": 3.5,
+        "totalLine": 43.5,
         "detail": "12/28 - 2:00 PM EST \u00b7 Military Bowl"
       },
       {
@@ -1677,8 +1677,8 @@
         "homeAbbr": "ARIZ",
         "favSide": "home",
         "favAbbr": "ARIZ",
-        "spread": 5.5,
-        "totalLine": 51.5,
+        "spread": 10.0,
+        "totalLine": 50.5,
         "detail": "12/28 - 5:00 PM EST \u00b7 Holiday Bowl"
       },
       {
@@ -1708,7 +1708,7 @@
         "favSide": "home",
         "favAbbr": "CLEM",
         "spread": 2.5,
-        "totalLine": 51.5,
+        "totalLine": 50.5,
         "detail": "12/29 - 5:30 PM EST \u00b7 Pop-Tarts Bowl"
       },
       {
@@ -1722,8 +1722,8 @@
         "homeAbbr": "ORE",
         "favSide": "home",
         "favAbbr": "ORE",
-        "spread": 3.0,
-        "totalLine": 56.5,
+        "spread": 3.5,
+        "totalLine": 60.5,
         "detail": "12/29 - 9:00 PM EST \u00b7 Alamo Bowl"
       }
     ],
@@ -1739,7 +1739,7 @@
         "homeAbbr": "AUB",
         "favSide": "home",
         "favAbbr": "AUB",
-        "spread": 7.5,
+        "spread": 8.5,
         "totalLine": 50.5,
         "detail": "12/30 - 11:30 AM EST \u00b7 Gator Bowl"
       },
@@ -1754,7 +1754,7 @@
         "homeAbbr": "UK",
         "favSide": "home",
         "favAbbr": "UK",
-        "spread": 3.0,
+        "spread": 4.0,
         "totalLine": 45.5,
         "detail": "12/30 - 3:00 PM EST \u00b7 Music City Bowl"
       },
@@ -1799,8 +1799,8 @@
         "homeAbbr": "UCLA",
         "favSide": "home",
         "favAbbr": "UCLA",
-        "spread": 4.5,
-        "totalLine": 49.5,
+        "spread": 6.5,
+        "totalLine": 48.5,
         "detail": "12/31 - 2:00 PM EST \u00b7 Sun Bowl"
       },
       {
@@ -1815,7 +1815,7 @@
         "favSide": "away",
         "favAbbr": "USC",
         "spread": 1.5,
-        "totalLine": 61.5,
+        "totalLine": 65.5,
         "detail": "12/31 - 3:45 PM EST \u00b7 Las Vegas Bowl"
       },
       {
@@ -1846,7 +1846,7 @@
         "homeAbbr": "ND",
         "favSide": "home",
         "favAbbr": "ND",
-        "spread": 9.5,
+        "spread": 10.0,
         "totalLine": 43.5,
         "detail": "1/1 - 12:00 PM EST \u00b7 Cotton Bowl (CFP QF)"
       },
@@ -1877,7 +1877,7 @@
         "favSide": "away",
         "favAbbr": "TEX",
         "spread": 3.0,
-        "totalLine": 51.5,
+        "totalLine": 49.5,
         "detail": "1/1 - 8:00 PM EST \u00b7 Rose Bowl (CFP QF)"
       },
       {
@@ -1906,7 +1906,7 @@
         "homeAbbr": "LT",
         "favSide": "away",
         "favAbbr": "MEM",
-        "spread": 7.5,
+        "spread": 9.5,
         "totalLine": 55.5,
         "detail": "1/2 - 3:30 PM EST \u00b7 First Responder Bowl"
       },
@@ -1921,7 +1921,7 @@
         "homeAbbr": "NDSU",
         "favSide": "home",
         "favAbbr": "NDSU",
-        "spread": 10.5,
+        "spread": 10.0,
         "totalLine": 44.5,
         "detail": "1/2 - 4:30 PM EST \u00b7 Arizona Bowl"
       },
@@ -9605,16 +9605,37 @@
     "401874417": {
       "a": 14,
       "h": 20,
-      "done": false,
-      "detail": "1:21 - 4th",
-      "state": "in"
+      "done": true,
+      "detail": "Final",
+      "state": "post"
     },
     "401874418": {
-      "a": 7,
-      "h": 7,
-      "done": false,
-      "detail": "11:34 - 2nd",
-      "state": "in"
+      "a": 31,
+      "h": 17,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874419": {
+      "a": 35,
+      "h": 14,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874420": {
+      "a": 41,
+      "h": 24,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
+    },
+    "401874422": {
+      "a": 3,
+      "h": 24,
+      "done": true,
+      "detail": "Final",
+      "state": "post"
     }
   },
   "lines": {
@@ -18354,10 +18375,10 @@
         "homeName": "Virginia Tech",
         "awayAbbr": "ARMY",
         "homeAbbr": "VT",
-        "favSide": "home",
-        "favAbbr": "VT",
-        "spread": 2.5,
-        "totalLine": 49.5,
+        "favSide": "away",
+        "favAbbr": "ARMY",
+        "spread": 3.5,
+        "totalLine": 43.5,
         "detail": "12/28 - 2:00 PM EST \u00b7 Military Bowl",
         "state": "pre"
       },
@@ -18372,8 +18393,8 @@
         "homeAbbr": "ARIZ",
         "favSide": "home",
         "favAbbr": "ARIZ",
-        "spread": 5.5,
-        "totalLine": 51.5,
+        "spread": 10.0,
+        "totalLine": 50.5,
         "detail": "12/28 - 5:00 PM EST \u00b7 Holiday Bowl",
         "state": "pre"
       },
@@ -18405,7 +18426,7 @@
         "favSide": "home",
         "favAbbr": "CLEM",
         "spread": 2.5,
-        "totalLine": 51.5,
+        "totalLine": 50.5,
         "detail": "12/29 - 5:30 PM EST \u00b7 Pop-Tarts Bowl",
         "state": "pre"
       },
@@ -18420,8 +18441,8 @@
         "homeAbbr": "ORE",
         "favSide": "home",
         "favAbbr": "ORE",
-        "spread": 3.0,
-        "totalLine": 56.5,
+        "spread": 3.5,
+        "totalLine": 60.5,
         "detail": "12/29 - 9:00 PM EST \u00b7 Alamo Bowl",
         "state": "pre"
       }
@@ -18438,7 +18459,7 @@
         "homeAbbr": "AUB",
         "favSide": "home",
         "favAbbr": "AUB",
-        "spread": 7.5,
+        "spread": 8.5,
         "totalLine": 50.5,
         "detail": "12/30 - 11:30 AM EST \u00b7 Gator Bowl",
         "state": "pre"
@@ -18454,7 +18475,7 @@
         "homeAbbr": "UK",
         "favSide": "home",
         "favAbbr": "UK",
-        "spread": 3.0,
+        "spread": 4.0,
         "totalLine": 45.5,
         "detail": "12/30 - 3:00 PM EST \u00b7 Music City Bowl",
         "state": "pre"
@@ -18502,8 +18523,8 @@
         "homeAbbr": "UCLA",
         "favSide": "home",
         "favAbbr": "UCLA",
-        "spread": 4.5,
-        "totalLine": 49.5,
+        "spread": 6.5,
+        "totalLine": 48.5,
         "detail": "12/31 - 2:00 PM EST \u00b7 Sun Bowl",
         "state": "pre"
       },
@@ -18519,7 +18540,7 @@
         "favSide": "away",
         "favAbbr": "USC",
         "spread": 1.5,
-        "totalLine": 61.5,
+        "totalLine": 65.5,
         "detail": "12/31 - 3:45 PM EST \u00b7 Las Vegas Bowl",
         "state": "pre"
       },
@@ -18552,7 +18573,7 @@
         "homeAbbr": "ND",
         "favSide": "home",
         "favAbbr": "ND",
-        "spread": 9.5,
+        "spread": 10.0,
         "totalLine": 43.5,
         "detail": "1/1 - 12:00 PM EST \u00b7 Cotton Bowl (CFP QF)",
         "state": "pre"
@@ -18585,7 +18606,7 @@
         "favSide": "away",
         "favAbbr": "TEX",
         "spread": 3.0,
-        "totalLine": 51.5,
+        "totalLine": 49.5,
         "detail": "1/1 - 8:00 PM EST \u00b7 Rose Bowl (CFP QF)",
         "state": "pre"
       },
@@ -18616,7 +18637,7 @@
         "homeAbbr": "LT",
         "favSide": "away",
         "favAbbr": "MEM",
-        "spread": 7.5,
+        "spread": 9.5,
         "totalLine": 55.5,
         "detail": "1/2 - 3:30 PM EST \u00b7 First Responder Bowl",
         "state": "pre"
@@ -18632,7 +18653,7 @@
         "homeAbbr": "NDSU",
         "favSide": "home",
         "favAbbr": "NDSU",
-        "spread": 10.5,
+        "spread": 10.0,
         "totalLine": 44.5,
         "detail": "1/2 - 4:30 PM EST \u00b7 Arizona Bowl",
         "state": "pre"
